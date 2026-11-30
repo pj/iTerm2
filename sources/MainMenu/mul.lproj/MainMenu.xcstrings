@@ -10471,6 +10471,18 @@
         }
       }
     },
+    "Lk3-Ly-Lt2.title" : {
+      "comment" : "Class = \"NSMenuItem\"; title = \"Lock Location\"; ObjectID = \"Lk3-Ly-Lt2\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Lock Location"
+          }
+        }
+      }
+    },
     "LR1-f6-Fa9.title" : {
       "comment" : "Class = \"NSMenuItem\"; title = \"New Window with Current Profile\"; ObjectID = \"LR1-f6-Fa9\";",
       "extractionState" : "extracted_with_value",
